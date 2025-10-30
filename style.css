@@ -1,0 +1,101 @@
+body{
+    background: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#container{
+    width: 1000px;
+    height: 600px;
+    background-image:linear-gradient(rgba(145, 0, 97, 0.493), rgba(18, 6, 180, 0.589)), url(4k-Space-Meets-Earth-4K-Wallpaper.jpg);
+    margin: 20px auto;
+    background-size: cover;
+    border-radius: 15px;
+}
+
+#calculator{
+    width: 320px;
+    height: 520px;
+    background-color: #cececece;
+    position: relative;
+    top: 40px;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 10px 9px 8px 5px rgb(73 35 77 / 80%);
+}
+
+#result{
+    height: 120px;
+}
+
+#keyboard{
+    height: 400px;
+}
+
+#history{
+    height: 20px;
+    text-align: right;
+    font-size: 15px;
+    margin: 0 20px;
+    color: rgb(75, 70, 70);
+    padding-top: 20px;
+}
+
+#output{
+    height: 60px;
+    text-align: right;
+    font-size: 30px;
+    margin: 10px 20px;
+    color: #000000;
+}
+
+.operator, .number, .empty{
+    width: 50px;
+    height: 50px;
+    margin: 15px;
+    float: left;
+    border-radius: 50%;
+    border-width: 0;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.number, .empty{
+    background-color: #cecece00;
+}
+
+.number, .operator{
+    cursor: pointer;
+}
+
+.number:active, .operator:active{
+    font-size: 12px;
+}
+
+.number:focus, .operator:focus, .empty:focus{
+    outline: 0;
+}
+
+button:nth-child(4){
+    font-size: 20px;
+    background-color:palevioletred ;
+}
+
+button:nth-child(8){
+    font-size: 20px;
+    background-color: blueviolet ;
+}
+
+button:nth-child(12){
+    font-size: 20px;
+    background-color: pink;
+}
+
+button:nth-child(16){
+    font-size: 20px;
+    background-color:blue ;
+}
+
+button:nth-child(20){
+    font-size: 20px;
+    background-color: rgb(160, 62, 95) ;
+}
